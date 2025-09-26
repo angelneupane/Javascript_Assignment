@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JavaScript & jQuery Lab Report</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      line-height: 1.6;
+    }
+    h2 {
+      color: #2c3e50;
+      margin-top: 30px;
+    }
+    pre {
+      background: #f4f4f4;
+      padding: 10px;
+      border-left: 4px solid #3498db;
+      overflow-x: auto;
+    }
+    a {
+      color: #2980b9;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>JavaScript & jQuery Lab Report</h1>
+  <p><strong>Prepared by:</strong> Angel Neupane</p>
+  <p><a href="form1.html" target="_blank">Go to Form1 Task →</a></p>
+
+  <h2>1. What is an event in JavaScript? Give examples.</h2>
+  <p>An <b>event</b> in JavaScript is an action or occurrence that happens in the browser, which JavaScript can respond to.</p>
+  <ul>
+    <li><code>onclick</code> – when a button is clicked.</li>
+    <li><code>onmouseover</code> – when the mouse pointer hovers.</li>
+    <li><code>onkeydown</code> – when a keyboard key is pressed.</li>
+  </ul>
+
+  <h2>2. What are the different ways to handle events in JavaScript?</h2>
+  <ul>
+    <li><b>Inline Event Handling</b> – <code>&lt;button onclick="myFunction()"&gt;</code></li>
+    <li><b>DOM Property</b> – <code>element.onclick = function() {...}</code></li>
+    <li><b>addEventListener()</b> – <code>element.addEventListener("click", function() {...})</code></li>
+  </ul>
+
+  <h2>3. Difference between inline event handling and addEventListener()</h2>
+  <ul>
+    <li>Inline supports only one handler, mixes HTML + JS.</li>
+    <li><code>addEventListener()</code> supports multiple handlers, keeps code clean.</li>
+  </ul>
+
+  <h2>4. What are keyboard events in JavaScript? Give examples.</h2>
+  <ul>
+    <li><code>onkeydown</code> – key pressed.</li>
+    <li><code>onkeyup</code> – key released.</li>
+  </ul>
+  <pre>
+document.addEventListener("keydown", e => {
+  console.log("Key pressed: " + e.key);
+});
+  </pre>
+
+  <h2>5. What are mouse events in JavaScript? Give examples.</h2>
+  <ul>
+    <li><code>onclick</code> – click</li>
+    <li><code>ondblclick</code> – double click</li>
+    <li><code>onmouseover</code> – mouse enters</li>
+    <li><code>onmouseout</code> – mouse leaves</li>
+  </ul>
+
+  <h2>6. What is jQuery, and why is it used?</h2>
+  <p>jQuery is a fast, small, and feature-rich <b>JavaScript library</b> that simplifies DOM manipulation, event handling, animations, and AJAX.</p>
+
+  <h2>7. How do you include jQuery in a webpage?</h2>
+  <pre>
+&lt;script src="https://code.jquery.com/jquery-3.6.0.min.js"&gt;&lt;/script&gt;
+  </pre>
+
+  <h2>8. Difference between $(document).ready() and window.onload</h2>
+  <ul>
+    <li><code>$(document).ready()</code> runs when DOM is ready.</li>
+    <li><code>window.onload</code> runs only after all resources are loaded.</li>
+  </ul>
+
+  <h2>9. How do you select elements in jQuery? Give examples.</h2>
+  <pre>
+$("#id")       // by ID
+$(".class")    // by Class
+$("p")         // by Tag
+$("div, p")    // multiple
+  </pre>
+
+  <h2>10. jQuery Event Handling Methods</h2>
+  <ul>
+    <li><code>.click()</code> – fires on click.</li>
+    <li><code>.submit()</code> – when form submits.</li>
+    <li><code>.hover()</code> – hover in/out.</li>
+    <li><code>.append()</code> – add content at end.</li>
+    <li><code>.prepend()</code> – add content at start.</li>
+    <li><code>.before()</code> – insert before element.</li>
+    <li><code>.after()</code> – insert after element.</li>
+  </ul>
+
+  <h2>11. Difference between .html(), .css(), .text(), and .val()</h2>
+  <ul>
+    <li><code>.html()</code> – sets/gets HTML.</li>
+    <li><code>.text()</code> – sets/gets plain text.</li>
+    <li><code>.css()</code> – sets/gets CSS styles.</li>
+    <li><code>.val()</code> – sets/gets form field values.</li>
+  </ul>
+
+  <h2>12. Show, hide, and toggle in jQuery</h2>
+  <pre>
+$("#id").show();
+$("#id").hide();
+$("#id").toggle();
+  </pre>
+
+</body>
+</html>
